@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/garmin-customizer/static/css/main.d3ed2b1d.css",
+    "main.js": "/garmin-customizer/static/js/main.1c4e5ec8.js",
+    "index.html": "/garmin-customizer/index.html",
+    "main.d3ed2b1d.css.map": "/garmin-customizer/static/css/main.d3ed2b1d.css.map",
+    "main.1c4e5ec8.js.map": "/garmin-customizer/static/js/main.1c4e5ec8.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d3ed2b1d.css",
+    "static/js/main.1c4e5ec8.js"
+  ]
+}
