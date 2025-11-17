@@ -6,7 +6,7 @@ import { RoomEnvironment } from "three/examples/jsm/environments/RoomEnvironment
 import { RGBELoader } from "three/examples/jsm/loaders/RGBELoader.js";
 
 export default function Visualizer({
-  modelPath = "/assets/watch.glb",
+  modelPath = "gh-pages/assets/watch.glb",
   config = { caseId: "indigo", bandId: "purple" },
 }) {
   const mountRef = useRef(null);
@@ -86,16 +86,16 @@ export default function Visualizer({
     if (caseId === "indigo") {
       caseHex = "#3b2475";
       grayHex = "#262932"; // dark gray
-      screenTexPath = "/assets/indigo_screen.png";
+      screenTexPath = "gh-pages/assets/indigo_screen.png";
     } else if (caseId === "slate") {
       caseHex = "#3a3f4a";
       grayHex = "#70757f"; // medium gray
-      screenTexPath = "/assets/slategray_screen.png";
+      screenTexPath = "gh-pages/assets/slategray_screen.png";
     } else if (caseId === "yellow") {
       caseHex = "#8c9416";
       grayHex = "#dfe2ea"; // light gray
       screenTexPath =
-        "/assets/Garmin_Forerunner_570_47mm_2025_Turquoise_Screen.png";
+        "gh-pages/assets/Garmin_Forerunner_570_47mm_2025_Turquoise_Screen.png";
     }
 
     if (caseMat?.color) {
